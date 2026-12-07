@@ -1,4 +1,5 @@
 # Stock Price Lab 📈
+**[🔗 Live demo](https://stock-price-lab-fodmqmhuyzsh7utaaxxg7w.streamlit.app/)**
 
 A small Streamlit app for exploring daily stock prices and testing a simple short-term price forecast (1, 5 or 10 trading sessions ahead) with a built-in backtest, so you can see how the forecast compares with a naive guess.
 
